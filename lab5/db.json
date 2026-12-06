@@ -1,0 +1,13 @@
+{
+  "/reviews": {
+    "get": [
+      { "id": 1, "author": "Анна", "text": "Хорошо спасибо" },
+      { "id": 2, "author": "Иван", "text": "Быстрая доставка" }
+      
+    ]
+  },
+  "/orders": {
+    "get": [],
+    "post": { "success": true, "message": "Заказ создан" }
+  }
+}
